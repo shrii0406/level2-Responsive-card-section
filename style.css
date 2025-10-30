@@ -1,0 +1,39 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  background: linear-gradient(135deg, #0d0221, #1E003B);
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+/* Header Gradient */
+.bg-gradient {
+  background: linear-gradient(90deg, #ff4b91, #ff9a9e);
+  box-shadow: 0 3px 15px rgba(255, 75, 145, 0.3);
+}
+
+/* Cards Styling */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(255, 75, 145, 0.3);
+}
+
+.card-title {
+  color: #E91E63;
+}
+
+footer {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 14px;
+}
+/* ✅ Fix for uneven card images */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
